@@ -1,0 +1,26 @@
+# Node
+node_modules/
+dist/
+logs/
+
+# Environment
+.env
+*.env
+
+# Firebase private key
+devbills-13b96-firebase-adminsdk-fbsvc-2fd46e22e5.json
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Prisma generated files
+prisma/generated/
+
+# Lock file (se usar Yarn, ignore o do npm, e vice-versa)
+package-lock.json
+# ou
+yarn.lock
